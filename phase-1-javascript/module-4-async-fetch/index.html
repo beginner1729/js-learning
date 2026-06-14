@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CryptoDash — Module 4 (live)</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="dash">
+      <header class="dash__header">
+        <div>
+          <h1>CryptoDash 📊 <span class="live">LIVE</span></h1>
+          <p>Module 4 — real data over the network with fetch + async/await.</p>
+        </div>
+        <button id="refresh" class="btn">Refresh</button>
+      </header>
+
+      <!-- One status region for the three async states: loading / error / ok.
+           Only one is shown at a time. -->
+      <section id="status" class="status" aria-live="polite"></section>
+
+      <ul id="list" class="coin-list"></ul>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reaction Timer — Module 1</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="game">
+      <h1>Reaction Timer 🎮</h1>
+      <p class="game__hint">
+        Click <strong>Start</strong>, wait for the box to turn green, then click
+        it as fast as you can. Click too early and it doesn't count!
+      </p>
+
+      <!-- The play area. We change its color/state by toggling CSS classes,
+           never by rewriting its styles by hand. data-state holds the current
+           phase so CSS and JS agree on what's happening. -->
+      <button id="pad" class="pad" data-state="idle">
+        <span id="message">Press Start to begin</span>
+      </button>
+
+      <div class="controls">
+        <button id="start" class="btn">Start</button>
+      </div>
+
+      <dl class="scoreboard">
+        <div>
+          <dt>Last</dt>
+          <dd id="last">—</dd>
+        </div>
+        <div>
+          <dt>Best</dt>
+          <dd id="best">—</dd>
+        </div>
+        <div>
+          <dt>Rounds</dt>
+          <dd id="rounds">0</dd>
+        </div>
+      </dl>
+    </main>
+
+    <!-- type="module" = this file uses ES modules and runs after the DOM is
+         parsed, so our querySelector calls always find their elements. -->
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

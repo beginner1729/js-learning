@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CryptoDash — Module 2</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="dash">
+      <header class="dash__header">
+        <h1>CryptoDash 📊</h1>
+        <p>Module 2 — turning raw coin data into something a human can read.</p>
+      </header>
+
+      <!-- Featured coin: a single card built from one transformed coin object. -->
+      <section id="featured" class="featured"></section>
+
+      <!-- Full list: rendered with a simple for...of loop for now. In Module 3
+           we'll rebuild this with array methods + search/filter/sort. -->
+      <section>
+        <h2>Market</h2>
+        <ul id="list" class="coin-list"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CryptoDash — Module 5 (modular)</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="dash">
+      <header class="dash__header">
+        <div>
+          <h1>CryptoDash 📊 <span class="live">LIVE</span></h1>
+          <p>Module 5 — same app, now split into clean ES modules.</p>
+        </div>
+        <button id="refresh" class="btn">Refresh</button>
+      </header>
+
+      <section id="status" class="status" aria-live="polite"></section>
+      <section id="stats" class="stats"></section>
+
+      <div class="toolbar">
+        <input
+          id="search"
+          class="toolbar__search"
+          type="search"
+          placeholder="Search name or symbol…"
+          autocomplete="off"
+        />
+        <select id="sort" class="toolbar__sort">
+          <option value="market_cap">Market cap ↓</option>
+          <option value="price">Price ↓</option>
+          <option value="change">24h change ↓</option>
+          <option value="name">Name A→Z</option>
+        </select>
+      </div>
+
+      <ul id="list" class="coin-list"></ul>
+    </main>
+
+    <!-- Only ONE script tag — main.js imports everything else it needs. -->
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
